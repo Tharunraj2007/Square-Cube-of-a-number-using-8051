@@ -29,6 +29,7 @@ To write and execute an Assembly language program for finding the square of a gi
 
 ## OUTPUT
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/a7d4b112-cbc9-49ee-8efd-c71b8e6f148e" />
 
 ## RESULT
 Thus, the square of the given data is calculated using 8051 Keil.
@@ -62,6 +63,7 @@ To write and execute an Assembly language program for finding the cube of a give
 
 
 ## OUTPUT
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/2883af52-0a0e-4e73-9341-730fd17d16dd" />
 
 ## RESULT
 Thus, the cube of the given data is calculated using 8051 Keil.
